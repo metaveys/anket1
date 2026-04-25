@@ -1,0 +1,139 @@
+{
+  "template_name": "demo_likert",
+  "page_width": 900,
+  "page_height": 600,
+  "questions": [
+    {
+      "question_id": 1,
+      "variable_name": "S1",
+      "type": "likert",
+      "options": [
+        {
+          "value": 1,
+          "x": 80,
+          "y": 80,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 2,
+          "x": 220,
+          "y": 80,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 3,
+          "x": 360,
+          "y": 80,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 4,
+          "x": 500,
+          "y": 80,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 5,
+          "x": 640,
+          "y": 80,
+          "w": 80,
+          "h": 80
+        }
+      ],
+      "reverse_coded": false,
+      "dimension": "Genel"
+    },
+    {
+      "question_id": 2,
+      "variable_name": "S2",
+      "type": "likert",
+      "options": [
+        {
+          "value": 1,
+          "x": 80,
+          "y": 220,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 2,
+          "x": 220,
+          "y": 220,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 3,
+          "x": 360,
+          "y": 220,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 4,
+          "x": 500,
+          "y": 220,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 5,
+          "x": 640,
+          "y": 220,
+          "w": 80,
+          "h": 80
+        }
+      ],
+      "reverse_coded": false,
+      "dimension": "Genel"
+    },
+    {
+      "question_id": 3,
+      "variable_name": "S3",
+      "type": "likert",
+      "options": [
+        {
+          "value": 1,
+          "x": 80,
+          "y": 360,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 2,
+          "x": 220,
+          "y": 360,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 3,
+          "x": 360,
+          "y": 360,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 4,
+          "x": 500,
+          "y": 360,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "value": 5,
+          "x": 640,
+          "y": 360,
+          "w": 80,
+          "h": 80
+        }
+      ],
+      "reverse_coded": false,
+      "dimension": "Genel"
+    }
+  ]
+}

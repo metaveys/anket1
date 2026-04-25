@@ -1,0 +1,575 @@
+{
+  "template_name": "deneme78",
+  "page_count": 1,
+  "pages": [
+    {
+      "page_index": 1,
+      "page_name": "Sayfa 1",
+      "page_width": 740,
+      "page_height": 607,
+      "questions": [
+        {
+          "question_id": 1,
+          "variable_name": "S1",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 378,
+              "y": 188,
+              "w": 57,
+              "h": 21,
+              "reference_roi_path": "template_refs/p1_S1_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 436,
+              "y": 188,
+              "w": 55,
+              "h": 21,
+              "reference_roi_path": "template_refs/p1_S1_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 491,
+              "y": 188,
+              "w": 66,
+              "h": 21,
+              "reference_roi_path": "template_refs/p1_S1_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 561,
+              "y": 184,
+              "w": 62,
+              "h": 24,
+              "reference_roi_path": "template_refs/p1_S1_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 623,
+              "y": 190,
+              "w": 83,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S1_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 2,
+          "variable_name": "S2",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 210,
+              "w": 57,
+              "h": 16,
+              "reference_roi_path": "template_refs/p1_S2_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 434,
+              "y": 209,
+              "w": 57,
+              "h": 16,
+              "reference_roi_path": "template_refs/p1_S2_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 209,
+              "w": 62,
+              "h": 20,
+              "reference_roi_path": "template_refs/p1_S2_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 559,
+              "y": 208,
+              "w": 62,
+              "h": 20,
+              "reference_roi_path": "template_refs/p1_S2_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 625,
+              "y": 210,
+              "w": 82,
+              "h": 19,
+              "reference_roi_path": "template_refs/p1_S2_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 3,
+          "variable_name": "S3",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 378,
+              "y": 226,
+              "w": 57,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S3_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 440,
+              "y": 226,
+              "w": 52,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S3_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 493,
+              "y": 227,
+              "w": 65,
+              "h": 19,
+              "reference_roi_path": "template_refs/p1_S3_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 558,
+              "y": 225,
+              "w": 65,
+              "h": 20,
+              "reference_roi_path": "template_refs/p1_S3_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 627,
+              "y": 230,
+              "w": 79,
+              "h": 16,
+              "reference_roi_path": "template_refs/p1_S3_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 4,
+          "variable_name": "S4",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 377,
+              "y": 244,
+              "w": 60,
+              "h": 19,
+              "reference_roi_path": "template_refs/p1_S4_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 440,
+              "y": 246,
+              "w": 51,
+              "h": 16,
+              "reference_roi_path": "template_refs/p1_S4_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 244,
+              "w": 62,
+              "h": 23,
+              "reference_roi_path": "template_refs/p1_S4_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 558,
+              "y": 244,
+              "w": 68,
+              "h": 19,
+              "reference_roi_path": "template_refs/p1_S4_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 625,
+              "y": 246,
+              "w": 87,
+              "h": 19,
+              "reference_roi_path": "template_refs/p1_S4_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 5,
+          "variable_name": "S5",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 264,
+              "w": 56,
+              "h": 34,
+              "reference_roi_path": "template_refs/p1_S5_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 438,
+              "y": 264,
+              "w": 53,
+              "h": 37,
+              "reference_roi_path": "template_refs/p1_S5_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 493,
+              "y": 264,
+              "w": 63,
+              "h": 35,
+              "reference_roi_path": "template_refs/p1_S5_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 560,
+              "y": 264,
+              "w": 65,
+              "h": 35,
+              "reference_roi_path": "template_refs/p1_S5_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 626,
+              "y": 265,
+              "w": 81,
+              "h": 35,
+              "reference_roi_path": "template_refs/p1_S5_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 6,
+          "variable_name": "S6",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 302,
+              "w": 56,
+              "h": 33,
+              "reference_roi_path": "template_refs/p1_S6_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 433,
+              "y": 300,
+              "w": 58,
+              "h": 34,
+              "reference_roi_path": "template_refs/p1_S6_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 497,
+              "y": 297,
+              "w": 61,
+              "h": 37,
+              "reference_roi_path": "template_refs/p1_S6_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 559,
+              "y": 302,
+              "w": 65,
+              "h": 33,
+              "reference_roi_path": "template_refs/p1_S6_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 624,
+              "y": 301,
+              "w": 86,
+              "h": 35,
+              "reference_roi_path": "template_refs/p1_S6_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 7,
+          "variable_name": "S7",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 382,
+              "y": 334,
+              "w": 52,
+              "h": 36,
+              "reference_roi_path": "template_refs/p1_S7_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 437,
+              "y": 335,
+              "w": 55,
+              "h": 33,
+              "reference_roi_path": "template_refs/p1_S7_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 337,
+              "w": 63,
+              "h": 33,
+              "reference_roi_path": "template_refs/p1_S7_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 562,
+              "y": 337,
+              "w": 60,
+              "h": 33,
+              "reference_roi_path": "template_refs/p1_S7_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 625,
+              "y": 336,
+              "w": 83,
+              "h": 36,
+              "reference_roi_path": "template_refs/p1_S7_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 8,
+          "variable_name": "S8",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 381,
+              "y": 371,
+              "w": 55,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S8_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 437,
+              "y": 372,
+              "w": 56,
+              "h": 15,
+              "reference_roi_path": "template_refs/p1_S8_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 371,
+              "w": 64,
+              "h": 21,
+              "reference_roi_path": "template_refs/p1_S8_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 559,
+              "y": 372,
+              "w": 64,
+              "h": 17,
+              "reference_roi_path": "template_refs/p1_S8_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 623,
+              "y": 371,
+              "w": 83,
+              "h": 17,
+              "reference_roi_path": "template_refs/p1_S8_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 9,
+          "variable_name": "S9",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 387,
+              "w": 59,
+              "h": 21,
+              "reference_roi_path": "template_refs/p1_S9_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 438,
+              "y": 390,
+              "w": 54,
+              "h": 19,
+              "reference_roi_path": "template_refs/p1_S9_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 489,
+              "y": 388,
+              "w": 67,
+              "h": 22,
+              "reference_roi_path": "template_refs/p1_S9_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 559,
+              "y": 391,
+              "w": 64,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S9_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 623,
+              "y": 389,
+              "w": 86,
+              "h": 22,
+              "reference_roi_path": "template_refs/p1_S9_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 10,
+          "variable_name": "S10",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 377,
+              "y": 408,
+              "w": 57,
+              "h": 37,
+              "reference_roi_path": "template_refs/p1_S10_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 435,
+              "y": 410,
+              "w": 57,
+              "h": 36,
+              "reference_roi_path": "template_refs/p1_S10_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 410,
+              "w": 62,
+              "h": 37,
+              "reference_roi_path": "template_refs/p1_S10_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 558,
+              "y": 410,
+              "w": 66,
+              "h": 35,
+              "reference_roi_path": "template_refs/p1_S10_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 624,
+              "y": 410,
+              "w": 83,
+              "h": 33,
+              "reference_roi_path": "template_refs/p1_S10_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 11,
+          "variable_name": "S11",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 378,
+              "y": 447,
+              "w": 57,
+              "h": 33,
+              "reference_roi_path": "template_refs/p1_S11_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 436,
+              "y": 445,
+              "w": 53,
+              "h": 38,
+              "reference_roi_path": "template_refs/p1_S11_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 494,
+              "y": 446,
+              "w": 62,
+              "h": 36,
+              "reference_roi_path": "template_refs/p1_S11_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 560,
+              "y": 446,
+              "w": 65,
+              "h": 36,
+              "reference_roi_path": "template_refs/p1_S11_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 626,
+              "y": 440,
+              "w": 84,
+              "h": 43,
+              "reference_roi_path": "template_refs/p1_S11_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "template_name": "deneme5",
+  "page_count": 1,
+  "pages": [
+    {
+      "page_index": 1,
+      "page_name": "Sayfa 1",
+      "page_width": 740,
+      "page_height": 607,
+      "questions": [
+        {
+          "question_id": 1,
+          "variable_name": "S1",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 381,
+              "y": 189,
+              "w": 54,
+              "h": 19
+            },
+            {
+              "value": 2,
+              "x": 436,
+              "y": 189,
+              "w": 57,
+              "h": 18
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 190,
+              "w": 63,
+              "h": 16
+            },
+            {
+              "value": 4,
+              "x": 561,
+              "y": 188,
+              "w": 62,
+              "h": 18
+            },
+            {
+              "value": 5,
+              "x": 628,
+              "y": 191,
+              "w": 83,
+              "h": 15
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 2,
+          "variable_name": "S2",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 381,
+              "y": 210,
+              "w": 55,
+              "h": 16
+            },
+            {
+              "value": 2,
+              "x": 439,
+              "y": 210,
+              "w": 53,
+              "h": 16
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 209,
+              "w": 63,
+              "h": 17
+            },
+            {
+              "value": 4,
+              "x": 559,
+              "y": 208,
+              "w": 65,
+              "h": 19
+            },
+            {
+              "value": 5,
+              "x": 627,
+              "y": 209,
+              "w": 82,
+              "h": 19
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 3,
+          "variable_name": "S3",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 226,
+              "w": 58,
+              "h": 20
+            },
+            {
+              "value": 2,
+              "x": 439,
+              "y": 226,
+              "w": 54,
+              "h": 19
+            },
+            {
+              "value": 3,
+              "x": 494,
+              "y": 227,
+              "w": 65,
+              "h": 18
+            },
+            {
+              "value": 4,
+              "x": 561,
+              "y": 228,
+              "w": 62,
+              "h": 17
+            },
+            {
+              "value": 5,
+              "x": 626,
+              "y": 230,
+              "w": 82,
+              "h": 22
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 4,
+          "variable_name": "S4",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 245,
+              "w": 56,
+              "h": 18
+            },
+            {
+              "value": 2,
+              "x": 437,
+              "y": 248,
+              "w": 55,
+              "h": 15
+            },
+            {
+              "value": 3,
+              "x": 493,
+              "y": 247,
+              "w": 65,
+              "h": 16
+            },
+            {
+              "value": 4,
+              "x": 561,
+              "y": 247,
+              "w": 58,
+              "h": 16
+            },
+            {
+              "value": 5,
+              "x": 628,
+              "y": 247,
+              "w": 79,
+              "h": 16
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 5,
+          "variable_name": "S5",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 261,
+              "w": 54,
+              "h": 39
+            },
+            {
+              "value": 2,
+              "x": 437,
+              "y": 265,
+              "w": 56,
+              "h": 33
+            },
+            {
+              "value": 3,
+              "x": 497,
+              "y": 266,
+              "w": 59,
+              "h": 35
+            },
+            {
+              "value": 4,
+              "x": 560,
+              "y": 266,
+              "w": 63,
+              "h": 34
+            },
+            {
+              "value": 5,
+              "x": 628,
+              "y": 265,
+              "w": 77,
+              "h": 35
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 6,
+          "variable_name": "S6",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 380,
+              "y": 300,
+              "w": 55,
+              "h": 36
+            },
+            {
+              "value": 2,
+              "x": 438,
+              "y": 302,
+              "w": 52,
+              "h": 32
+            },
+            {
+              "value": 3,
+              "x": 494,
+              "y": 300,
+              "w": 63,
+              "h": 34
+            },
+            {
+              "value": 4,
+              "x": 558,
+              "y": 302,
+              "w": 66,
+              "h": 32
+            },
+            {
+              "value": 5,
+              "x": 627,
+              "y": 299,
+              "w": 79,
+              "h": 35
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 7,
+          "variable_name": "S7",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 382,
+              "y": 335,
+              "w": 53,
+              "h": 34
+            },
+            {
+              "value": 2,
+              "x": 439,
+              "y": 336,
+              "w": 53,
+              "h": 35
+            },
+            {
+              "value": 3,
+              "x": 494,
+              "y": 335,
+              "w": 66,
+              "h": 37
+            },
+            {
+              "value": 4,
+              "x": 560,
+              "y": 336,
+              "w": 65,
+              "h": 35
+            },
+            {
+              "value": 5,
+              "x": 627,
+              "y": 336,
+              "w": 79,
+              "h": 33
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 8,
+          "variable_name": "S8",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 382,
+              "y": 372,
+              "w": 55,
+              "h": 18
+            },
+            {
+              "value": 2,
+              "x": 438,
+              "y": 371,
+              "w": 55,
+              "h": 18
+            },
+            {
+              "value": 3,
+              "x": 493,
+              "y": 372,
+              "w": 65,
+              "h": 16
+            },
+            {
+              "value": 4,
+              "x": 562,
+              "y": 373,
+              "w": 61,
+              "h": 17
+            },
+            {
+              "value": 5,
+              "x": 627,
+              "y": 372,
+              "w": 83,
+              "h": 19
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 9,
+          "variable_name": "S9",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 381,
+              "y": 389,
+              "w": 55,
+              "h": 21
+            },
+            {
+              "value": 2,
+              "x": 439,
+              "y": 387,
+              "w": 52,
+              "h": 22
+            },
+            {
+              "value": 3,
+              "x": 493,
+              "y": 386,
+              "w": 65,
+              "h": 22
+            },
+            {
+              "value": 4,
+              "x": 561,
+              "y": 388,
+              "w": 64,
+              "h": 21
+            },
+            {
+              "value": 5,
+              "x": 624,
+              "y": 391,
+              "w": 85,
+              "h": 17
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 10,
+          "variable_name": "S10",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 378,
+              "y": 411,
+              "w": 57,
+              "h": 33
+            },
+            {
+              "value": 2,
+              "x": 438,
+              "y": 411,
+              "w": 54,
+              "h": 34
+            },
+            {
+              "value": 3,
+              "x": 493,
+              "y": 410,
+              "w": 64,
+              "h": 33
+            },
+            {
+              "value": 4,
+              "x": 560,
+              "y": 408,
+              "w": 61,
+              "h": 36
+            },
+            {
+              "value": 5,
+              "x": 625,
+              "y": 412,
+              "w": 83,
+              "h": 32
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 11,
+          "variable_name": "S11",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 378,
+              "y": 447,
+              "w": 57,
+              "h": 35
+            },
+            {
+              "value": 2,
+              "x": 441,
+              "y": 446,
+              "w": 52,
+              "h": 34
+            },
+            {
+              "value": 3,
+              "x": 491,
+              "y": 446,
+              "w": 67,
+              "h": 36
+            },
+            {
+              "value": 4,
+              "x": 559,
+              "y": 446,
+              "w": 64,
+              "h": 34
+            },
+            {
+              "value": 5,
+              "x": 627,
+              "y": 445,
+              "w": 81,
+              "h": 37
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 12,
+          "variable_name": "S12",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 377,
+              "y": 484,
+              "w": 56,
+              "h": 32
+            },
+            {
+              "value": 2,
+              "x": 436,
+              "y": 480,
+              "w": 57,
+              "h": 34
+            },
+            {
+              "value": 3,
+              "x": 492,
+              "y": 483,
+              "w": 67,
+              "h": 34
+            },
+            {
+              "value": 4,
+              "x": 559,
+              "y": 482,
+              "w": 63,
+              "h": 33
+            },
+            {
+              "value": 5,
+              "x": 625,
+              "y": 481,
+              "w": 82,
+              "h": 35
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 13,
+          "variable_name": "S13",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 516,
+              "w": 58,
+              "h": 36
+            },
+            {
+              "value": 2,
+              "x": 438,
+              "y": 515,
+              "w": 54,
+              "h": 38
+            },
+            {
+              "value": 3,
+              "x": 492,
+              "y": 518,
+              "w": 66,
+              "h": 33
+            },
+            {
+              "value": 4,
+              "x": 558,
+              "y": 515,
+              "w": 66,
+              "h": 37
+            },
+            {
+              "value": 5,
+              "x": 626,
+              "y": 517,
+              "w": 82,
+              "h": 37
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 14,
+          "variable_name": "S14",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 378,
+              "y": 553,
+              "w": 59,
+              "h": 34
+            },
+            {
+              "value": 2,
+              "x": 439,
+              "y": 550,
+              "w": 55,
+              "h": 36
+            },
+            {
+              "value": 3,
+              "x": 493,
+              "y": 550,
+              "w": 65,
+              "h": 37
+            },
+            {
+              "value": 4,
+              "x": 560,
+              "y": 555,
+              "w": 63,
+              "h": 32
+            },
+            {
+              "value": 5,
+              "x": 626,
+              "y": 555,
+              "w": 81,
+              "h": 31
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        }
+      ]
+    }
+  ]
+}

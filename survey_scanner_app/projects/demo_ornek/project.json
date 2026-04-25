@@ -1,0 +1,10 @@
+{
+  "project_name": "Demo Örnek",
+  "template_relative": "template.json",
+  "blank_form_relative": "blank_form.png",
+  "photos": [],
+  "results": [],
+  "export_history": [],
+  "omr_threshold": 0.18,
+  "updated_at": ""
+}

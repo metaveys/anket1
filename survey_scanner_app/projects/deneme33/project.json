@@ -1,0 +1,89 @@
+{
+  "project_name": "deneme33",
+  "template_relative": "template.json",
+  "blank_form_relative": "blank_form_sayfa1.png",
+  "blank_forms": {
+    "1": "blank_form_sayfa1.png"
+  },
+  "page_count": 1,
+  "photos": [
+    {
+      "relative_path": "photos/kullanıcı1.png",
+      "participant_id": 1,
+      "page_index": 1,
+      "content_hash": "71e9861d22098b4b462561402bcb443d81e6b575bc4639ee6a8d34f719e5fef7"
+    },
+    {
+      "relative_path": "photos/kullanıcı2.png",
+      "participant_id": 2,
+      "page_index": 1,
+      "content_hash": "e02486d2ad85e621900c0f39e010e23e41f4a03aec80e956b3616a22b6dd24c0"
+    },
+    {
+      "relative_path": "photos/kullanıcı3.png",
+      "participant_id": 3,
+      "page_index": 1,
+      "content_hash": "823de6c6abb707e70bbe7d4cd3bb3c19fcb7d730a14853321da30cc3dbffcd9e"
+    }
+  ],
+  "results": [],
+  "export_history": [
+    {
+      "kind": "xlsx",
+      "path": "C:\\Users\\PC\\Desktop\\aaaa.xlsx",
+      "at": "2026-04-24T21:41:47.005952+00:00"
+    }
+  ],
+  "omr_threshold": 0.18,
+  "reading_options": {
+    "auto_rotate": true,
+    "auto_perspective": true,
+    "blur_warn_below": 80.0,
+    "min_confidence_review": 0.8,
+    "empty_to_manual_review": true,
+    "multi_to_manual_review": true,
+    "mark_sensitivity": 50,
+    "inner_margin_ratio": 0.25,
+    "min_inner_margin": 4,
+    "inner_margin_normal": 0.15,
+    "inner_margin_small": 0.1,
+    "small_roi_px": 30,
+    "center_dark_threshold": 0.012,
+    "center_non_white_threshold": 0.02,
+    "center_edge_threshold": 0.008,
+    "center_stroke_threshold": 0.006,
+    "border_dark_threshold": 0.05,
+    "border_only_center_threshold": 0.015,
+    "core_region_ratio": 0.22,
+    "core_dark_threshold": 0.006,
+    "core_non_white_threshold": 0.02,
+    "core_edge_threshold": 0.006,
+    "core_stroke_threshold": 0.005,
+    "thr_dark": 0.015,
+    "thr_non_white": 0.025,
+    "thr_edge": 0.01,
+    "thr_laplacian": 20.0,
+    "thr_stroke": 0.008,
+    "thr_center": 0.04,
+    "min_mark_confidence": 0.15,
+    "minimum_confidence": 0.12,
+    "strong_confidence_floor": 0.22,
+    "adaptive_block_size": 11,
+    "subtract_inner_margin": 0.15,
+    "diff_pixel_ratio_threshold": 0.015,
+    "diff_contour_area_threshold": 8.0,
+    "diff_stroke_density_threshold": 0.01,
+    "subtraction_core_margin_ratio": 0.38,
+    "subtraction_core_min_diff_ratio": 0.004,
+    "subtraction_border_only_max_diff_ratio": 0.048,
+    "roi_align_max_shift": 4,
+    "minimum_answer_score": 0.04,
+    "clear_gap_threshold": 0.06,
+    "multi_gap_threshold": 0.02,
+    "noise_std_threshold": 0.008,
+    "score_w_template": 0.45,
+    "score_w_inner": 0.3,
+    "score_w_relative": 0.25
+  },
+  "updated_at": "2026-04-25T11:52:01.030410+00:00"
+}

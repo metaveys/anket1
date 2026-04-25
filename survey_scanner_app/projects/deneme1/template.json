@@ -1,0 +1,139 @@
+{
+  "template_name": "deneme1",
+  "page_width": 1536,
+  "page_height": 2040,
+  "questions": [
+    {
+      "question_id": 1,
+      "variable_name": "S1",
+      "type": "likert",
+      "options": [
+        {
+          "value": 1,
+          "x": 192,
+          "y": 682,
+          "w": 1080,
+          "h": 37
+        },
+        {
+          "value": 2,
+          "x": 192,
+          "y": 732,
+          "w": 1060,
+          "h": 40
+        },
+        {
+          "value": 3,
+          "x": 206,
+          "y": 800,
+          "w": 1023,
+          "h": 27
+        },
+        {
+          "value": 4,
+          "x": 222,
+          "y": 864,
+          "w": 1006,
+          "h": 23
+        },
+        {
+          "value": 5,
+          "x": 209,
+          "y": 905,
+          "w": 1009,
+          "h": 33
+        }
+      ],
+      "reverse_coded": false,
+      "dimension": ""
+    },
+    {
+      "question_id": 2,
+      "variable_name": "S2",
+      "type": "likert",
+      "options": [
+        {
+          "value": 1,
+          "x": 209,
+          "y": 1026,
+          "w": 1036,
+          "h": 43
+        },
+        {
+          "value": 2,
+          "x": 212,
+          "y": 1101,
+          "w": 1040,
+          "h": 43
+        },
+        {
+          "value": 3,
+          "x": 219,
+          "y": 1148,
+          "w": 1016,
+          "h": 47
+        },
+        {
+          "value": 4,
+          "x": 219,
+          "y": 1209,
+          "w": 1006,
+          "h": 50
+        },
+        {
+          "value": 5,
+          "x": 226,
+          "y": 1280,
+          "w": 1019,
+          "h": 54
+        }
+      ],
+      "reverse_coded": false,
+      "dimension": ""
+    },
+    {
+      "question_id": 3,
+      "variable_name": "S3",
+      "type": "likert",
+      "options": [
+        {
+          "value": 1,
+          "x": 209,
+          "y": 1408,
+          "w": 1036,
+          "h": 64
+        },
+        {
+          "value": 2,
+          "x": 226,
+          "y": 1475,
+          "w": 1026,
+          "h": 54
+        },
+        {
+          "value": 3,
+          "x": 226,
+          "y": 1530,
+          "w": 1016,
+          "h": 40
+        },
+        {
+          "value": 4,
+          "x": 219,
+          "y": 1584,
+          "w": 1060,
+          "h": 77
+        },
+        {
+          "value": 5,
+          "x": 209,
+          "y": 1681,
+          "w": 1090,
+          "h": 50
+        }
+      ],
+      "reverse_coded": false,
+      "dimension": ""
+    }
+  ]
+}

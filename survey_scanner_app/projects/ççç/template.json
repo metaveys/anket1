@@ -1,0 +1,167 @@
+{
+  "template_name": "ççç",
+  "page_count": 1,
+  "pages": [
+    {
+      "page_index": 1,
+      "page_name": "Sayfa 1",
+      "page_width": 740,
+      "page_height": 607,
+      "questions": [
+        {
+          "question_id": 1,
+          "variable_name": "S1",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 380,
+              "y": 189,
+              "w": 55,
+              "h": 17,
+              "reference_roi_path": "template_refs/p1_S1_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 441,
+              "y": 193,
+              "w": 56,
+              "h": 14,
+              "reference_roi_path": "template_refs/p1_S1_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 496,
+              "y": 188,
+              "w": 63,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S1_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 562,
+              "y": 193,
+              "w": 64,
+              "h": 16,
+              "reference_roi_path": "template_refs/p1_S1_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 632,
+              "y": 193,
+              "w": 76,
+              "h": 14,
+              "reference_roi_path": "template_refs/p1_S1_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 2,
+          "variable_name": "S2",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 379,
+              "y": 210,
+              "w": 53,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S2_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 439,
+              "y": 213,
+              "w": 54,
+              "h": 17,
+              "reference_roi_path": "template_refs/p1_S2_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 495,
+              "y": 211,
+              "w": 65,
+              "h": 16,
+              "reference_roi_path": "template_refs/p1_S2_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 560,
+              "y": 210,
+              "w": 64,
+              "h": 15,
+              "reference_roi_path": "template_refs/p1_S2_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 628,
+              "y": 213,
+              "w": 81,
+              "h": 16,
+              "reference_roi_path": "template_refs/p1_S2_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        },
+        {
+          "question_id": 3,
+          "variable_name": "S3",
+          "type": "likert_5",
+          "options": [
+            {
+              "value": 1,
+              "x": 380,
+              "y": 231,
+              "w": 55,
+              "h": 12,
+              "reference_roi_path": "template_refs/p1_S3_v1.png"
+            },
+            {
+              "value": 2,
+              "x": 436,
+              "y": 227,
+              "w": 56,
+              "h": 18,
+              "reference_roi_path": "template_refs/p1_S3_v2.png"
+            },
+            {
+              "value": 3,
+              "x": 494,
+              "y": 229,
+              "w": 65,
+              "h": 15,
+              "reference_roi_path": "template_refs/p1_S3_v3.png"
+            },
+            {
+              "value": 4,
+              "x": 562,
+              "y": 226,
+              "w": 60,
+              "h": 20,
+              "reference_roi_path": "template_refs/p1_S3_v4.png"
+            },
+            {
+              "value": 5,
+              "x": 627,
+              "y": 228,
+              "w": 84,
+              "h": 19,
+              "reference_roi_path": "template_refs/p1_S3_v5.png"
+            }
+          ],
+          "reverse_coded": false,
+          "dimension": "",
+          "orientation": "horizontal",
+          "option_shape": "square"
+        }
+      ]
+    }
+  ]
+}
